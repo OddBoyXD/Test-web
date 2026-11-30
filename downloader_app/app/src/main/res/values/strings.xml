@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">StreamGrabber</string>
+    <string name="title_settings">StreamGrabber Settings</string>
+    <string name="audio_folder_title">Audio Destination (.m4a)</string>
+    <string name="video_folder_title">Video Destination (.mp4)</string>
+    <string name="select_folder">Select Folder</string>
+    <string name="direct_download_title">Direct Instant Download</string>
+    <string name="direct_download_desc">Download in background without showing the dialog</string>
+    <string name="auto_dismiss_title">Auto-Dismiss Notification</string>
+    <string name="auto_dismiss_desc">Automatically clear notification when download finishes</string>
+    <string name="quality_title">Default Quality</string>
+</resources>
